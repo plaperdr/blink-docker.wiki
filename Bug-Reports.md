@@ -1,6 +1,6 @@
 Bugs
 - I get Firefox with italic font in 90% of the cases !
-
+- Sometimes Tor is activated by default and I don't understand German !
 
 
 Feature requests
