@@ -9,9 +9,12 @@ Feature requests
 - Add a button in a blink extension to ask for a new browser (instead of exiting the browser and restarting blink)
 - Add option to keep a certain set of browsers
 - Add a Desktop shortcut for easy launch (and replace default browser for those who want it)
-- Add a conf file to select specific plugins/browsers
+- Add a conf file to select specific plugins/browsers/os (change the pool of elements in which Blink picks, put a default one and have the ability for the user to define its own file)
 - Add Coffee break mode or automatic generation of environments (for those who do not close their browsers)
 - Have a new version of Firefox/Chrome faster (Less time between updates)
+- Windows/Mac support
+- Generation of Windows environment
+- Have a way to visualize the current generated fingerprint
 
 Installation
 - Use a Makefile for the installation
