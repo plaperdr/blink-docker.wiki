@@ -1,13 +1,20 @@
 Bugs
-- I get Firefox with italic font in 90% of the cases !
-- Sometimes Tor is activated by default and I don't understand German !
-- Blink kills my sound output !
-
+- Be able to run Blink outside the Blink repo folder (Environment path)
+- Fix Italic random default fonts (I get Firefox with italic font in 90% of the cases !)
+- Fix Tor activated by default bug(Sometimes Tor is activated by default and I don't understand German !)
+- Check interaction docker container/sound output (Blink kills my sound output !)
 
 Feature requests
+- Synchronize history between environments
 - Add a button in a blink extension to ask for a new browser (instead of exiting the browser and restarting blink)
-- Open a new browser when I open a new window (or tab)
 - Add option to keep a certain set of browsers
-- Add a UI to launch everything?
+- Add a Desktop shortcut for easy launch (and replace default browser for those who want it)
+- Add a conf file to select specific plugins/browsers
 - Add Coffee break mode or automatic generation of environments (for those who do not close their browsers)
+- Have a new version of Firefox/Chrome faster (Less time between updates)
 
+Installation
+- Use a Makefile for the installation
+
+Ideas
+- Open a new browser when I open a new window (or tab)
