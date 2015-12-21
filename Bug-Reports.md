@@ -3,6 +3,7 @@ Bugs
 - Fix Italic random default fonts (I get Firefox with italic font in 90% of the cases !)
 - Fix Tor activated by default bug(Sometimes Tor is activated by default and I don't understand German !)
 - Check interaction docker container/sound output (Blink kills my sound output !)
+- For slow connections, find a way not to use sudo or to use it only once (meta-container? add user to docker group "usermod -a -G docker user1"?)
 
 Feature requests
 - Synchronize history between environments
