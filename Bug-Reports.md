@@ -6,6 +6,7 @@ Bugs
 - For slow connections, find a way not to use sudo or to use it only once (meta-container? add user to docker group "usermod -a -G docker user1"?)
 
 Feature requests
+- Make a browser panel with options (Tor proxy, refresh, see current fingerprint)
 - Synchronize history between environments
 - Add a button in a blink extension to ask for a new browser (instead of exiting the browser and restarting blink)
 - Add option to keep a certain set of browsers
